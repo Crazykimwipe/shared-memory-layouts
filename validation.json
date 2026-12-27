@@ -1,0 +1,106 @@
+{
+  "seed": 290611,
+  "small": {
+    "permutations": 40320,
+    "distinct_masks": 84,
+    "profiles": 20
+  },
+  "mixed": {
+    "constructed": 2036,
+    "obstructions": 953,
+    "example_costs": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "classes": {
+    "through_zero": 8,
+    "classes": 64,
+    "partitions": 240
+  },
+  "model": {
+    "six": {
+      "cost": 1,
+      "linear_min_count": 56,
+      "linear_min_count_scalar": 3584,
+      "incidence_histogram": {
+        "1": 28,
+        "2": 7
+      },
+      "padding": [
+        56,
+        112,
+        80,
+        128,
+        56,
+        128,
+        80,
+        112
+      ]
+    },
+    "balanced": {
+      "cost": 3,
+      "linear_min_count": 70,
+      "linear_min_count_scalar": 4480,
+      "incidence_histogram": {
+        "3": 35
+      },
+      "padding": [
+        144,
+        292,
+        224,
+        300,
+        144,
+        300,
+        224,
+        292
+      ]
+    },
+    "all": {
+      "cost": 6,
+      "linear_min_count": 70,
+      "linear_min_count_scalar": 4480,
+      "incidence_histogram": {
+        "6": 35
+      },
+      "padding": [
+        288,
+        584,
+        448,
+        608,
+        288,
+        608,
+        448,
+        584
+      ]
+    },
+    "control": {
+      "cost": 0,
+      "linear_min_count": 8,
+      "linear_min_count_scalar": 512,
+      "incidence_histogram": {
+        "0": 4,
+        "1": 22,
+        "2": 7,
+        "3": 2
+      },
+      "padding": [
+        48,
+        104,
+        72,
+        120,
+        56,
+        120,
+        72,
+        104
+      ]
+    }
+  },
+  "solver": {
+    "impossible": 106,
+    "linear": 69,
+    "quadratic": 48
+  }
+}

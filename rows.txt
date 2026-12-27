@@ -1,0 +1,4 @@
+six {"tried":2097152,"mode":"add","phase_sum":56,"excess":8,"optima":3,"first":[0,0,0,0,0,0,0,0]}
+six {"tried":2097152,"mode":"xor","phase_sum":48,"excess":0,"optima":8,"first":[0,0,0,4,0,2,1,7]}
+balanced {"tried":2097152,"mode":"add","phase_sum":144,"excess":24,"optima":4,"first":[0,0,0,0,0,0,0,0]}
+balanced {"tried":2097152,"mode":"xor","phase_sum":120,"excess":0,"optima":8,"first":[0,0,0,4,0,2,1,7]}

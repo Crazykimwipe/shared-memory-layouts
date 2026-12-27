@@ -1,0 +1,2 @@
+six {"tried":34359738368,"mode":"modular","phase_sum":56,"excess":8,"optima":10,"first":[0,0,0,0,0,0,0,0]}
+balanced {"tried":34359738368,"mode":"modular","phase_sum":144,"excess":24,"optima":12,"first":[0,0,0,0,0,0,0,0]}

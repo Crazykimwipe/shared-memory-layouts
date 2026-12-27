@@ -1,0 +1,169 @@
+{
+  "table_checks": {
+    "entries": 134,
+    "distinct_owner_and_table": 131,
+    "duplicate_groups": [
+      [
+        "identity",
+        "fixed_8_16_32",
+        "moving_1_2_4"
+      ],
+      [
+        "linear_lut",
+        "fixed_10_17_32"
+      ]
+    ],
+    "offsets_checked": 548864
+  },
+  "companion_checks": {
+    "rtx4070tis": 30,
+    "vector4070tis": 30,
+    "audit_a": 42,
+    "audit_b": 42,
+    "recurrence4070tis": 36
+  },
+  "logical_cpu_sha256": {
+    "six/2": "60dc0f81a2aec840f55503287df9483e2b87b9b29b7579518f1241fc7ef6d00a",
+    "six/16": "370ff581d20a2252e146d1b24a151759342d80163ea7128d1d0e6e506394bc58",
+    "six/128": "ed53a6ca272252dc98ec56339d4e4f42b2478c1f3c6cd24433631b3d2359bf82",
+    "balanced/2": "dca8259b18c1271434e09ac2a89634c6877a6cbf9bac9d16b4ac734548a3b204",
+    "balanced/16": "9bf16c91b17ff426468859ddc9f3262c1fbc707a2e1ec15e8df2dfba62cfcc39",
+    "balanced/128": "be551d154afa82aeb1a10acbf3623b81155f3bd7d3d1a2b822314efd0bbc3f9d",
+    "control/2": "6ade1dbcdd999064b2704cd86a8645fc0626cf0d3ba8079ee79439a57d3b84df",
+    "control/16": "c96250cf1141548ea5fc9a954c671708658ceb7fd7d4ad73fcb198b5e6711851",
+    "control/128": "5a7ef02b09d34d0f68c3ae4d048eb8a8e497da1d1ad742cd30e7f8156605b086",
+    "cyclic/128": "a36a8d71e833f5ec2d495dd0757d2041255f35195b187b72d44d7643c078d4b2"
+  },
+  "cyclic_medians": {
+    "identity": {
+      "count": 1,
+      "best_us": 221.184,
+      "median_us": 221.184
+    },
+    "fixed_": {
+      "count": 70,
+      "best_us": 221.184,
+      "median_us": 221.824
+    },
+    "moving_": {
+      "count": 52,
+      "best_us": 220.96,
+      "median_us": 221.184
+    },
+    "pad": {
+      "count": 7,
+      "best_us": 221.792,
+      "median_us": 427.936
+    },
+    "xor": {
+      "count": 1,
+      "best_us": 288.384,
+      "median_us": 288.384
+    },
+    "linear_lut": {
+      "count": 1,
+      "best_us": 221.952,
+      "median_us": 221.952
+    },
+    "quadratic": {
+      "count": 1,
+      "best_us": 188.416,
+      "median_us": 188.416
+    },
+    "nonlinear_owner": {
+      "count": 1,
+      "best_us": 188.416,
+      "median_us": 188.416
+    }
+  },
+  "paired_ratios": {
+    "identity": {
+      "count": 1,
+      "rounds": 11,
+      "quadratic_wins": 11,
+      "ties": 0,
+      "minimum_ratio": 1.068196,
+      "median_ratio": 1.173913,
+      "maximum_ratio": 1.211956,
+      "ratios": [
+        1.179208,
+        1.211956,
+        1.094646,
+        1.17571,
+        1.068196,
+        1.173913,
+        1.136842,
+        1.173913,
+        1.133301,
+        1.17511,
+        1.179178
+      ]
+    },
+    "other_owner": {
+      "count": 1,
+      "rounds": 11,
+      "quadratic_wins": 3,
+      "ties": 1,
+      "minimum_ratio": 0.903206,
+      "median_ratio": 0.995245,
+      "maximum_ratio": 1.037591,
+      "ratios": [
+        1.026159,
+        1.0,
+        0.903206,
+        1.037591,
+        0.906404,
+        0.994905,
+        0.968421,
+        0.995245,
+        0.960157,
+        1.00102,
+        0.99949
+      ]
+    },
+    "affine_collections": {
+      "count": 122,
+      "rounds": 11,
+      "quadratic_wins": 11,
+      "ties": 0,
+      "minimum_ratio": 1.059113,
+      "median_ratio": 1.168988,
+      "maximum_ratio": 1.173263,
+      "ratios": [
+        1.173263,
+        1.172215,
+        1.059365,
+        1.170267,
+        1.059113,
+        1.168988,
+        1.132401,
+        1.168478,
+        1.128054,
+        1.16967,
+        1.172215
+      ]
+    },
+    "all_other": {
+      "count": 132,
+      "rounds": 11,
+      "quadratic_wins": 11,
+      "ties": 0,
+      "minimum_ratio": 1.059113,
+      "median_ratio": 1.168988,
+      "maximum_ratio": 1.173263,
+      "ratios": [
+        1.173263,
+        1.172215,
+        1.059365,
+        1.170267,
+        1.059113,
+        1.168988,
+        1.132401,
+        1.168478,
+        1.128054,
+        1.16967,
+        1.172215
+      ]
+    }
+  }
+}

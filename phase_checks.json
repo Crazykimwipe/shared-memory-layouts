@@ -1,0 +1,82 @@
+{
+  "isolated": [
+    {
+      "b": 1,
+      "three_cost_linear": 4,
+      "two_instruction_linear": 10,
+      "three_cost_quadratic": 3,
+      "two_instruction_quadratic": 8
+    },
+    {
+      "b": 2,
+      "three_cost_linear": 4,
+      "two_instruction_linear": 10,
+      "three_cost_quadratic": 3,
+      "two_instruction_quadratic": 8
+    },
+    {
+      "b": 3,
+      "three_cost_linear": 4,
+      "two_instruction_linear": 10,
+      "three_cost_quadratic": 3,
+      "two_instruction_quadratic": 8
+    },
+    {
+      "b": 4,
+      "three_cost_linear": 4,
+      "two_instruction_linear": 10,
+      "three_cost_quadratic": 3,
+      "two_instruction_quadratic": 8
+    },
+    {
+      "b": 5,
+      "three_cost_linear": 4,
+      "two_instruction_linear": 10,
+      "three_cost_quadratic": 3,
+      "two_instruction_quadratic": 8
+    }
+  ],
+  "reassign": {
+    "six": {
+      "histogram": {
+        "0": 1292,
+        "1": 103
+      },
+      "example": {
+        "assignment": [
+          1,
+          2,
+          12
+        ],
+        "kernel": [
+          5,
+          17,
+          41
+        ]
+      }
+    },
+    "balanced": {
+      "histogram": {
+        "0": 556,
+        "1": 188,
+        "2": 411,
+        "3": 162,
+        "4": 68,
+        "5": 2,
+        "6": 8
+      },
+      "example": {
+        "assignment": [
+          1,
+          2,
+          32
+        ],
+        "kernel": [
+          12,
+          20,
+          38
+        ]
+      }
+    }
+  }
+}

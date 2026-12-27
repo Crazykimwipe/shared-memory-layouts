@@ -1,0 +1,55 @@
+{
+  planes: 1395,
+  safe: 30,
+  differences: 35,
+  hist: {
+    '1': 56,
+    '2': 14,
+    '3': 280,
+    '4': 378,
+    '5': 168,
+    '6': 385,
+    '7': 8,
+    '8': 98,
+    '10': 7,
+    '14': 1
+  }
+}
+{ size: 5, ctr: 142506, n: 0, best: null }
+{ size: 6, ctr: 593775, n: 210, best: [ 0, 4, 8, 13, 27, 29 ] }
+{
+  basis: [ 1, 2, 4, 8, 16, 32 ],
+  words: 256,
+  maxBankLoadUnswizzled: 1,
+  maxBankLoadQuadratic: 1
+}
+{
+  basis: [ 1, 18, 38, 2, 4, 8 ],
+  words: 256,
+  maxBankLoadUnswizzled: 1,
+  maxBankLoadQuadratic: 1
+}
+{
+  basis: [ 2, 9, 37, 1, 4, 16 ],
+  words: 256,
+  maxBankLoadUnswizzled: 1,
+  maxBankLoadQuadratic: 1
+}
+{
+  basis: [ 3, 29, 37, 1, 4, 8 ],
+  words: 256,
+  maxBankLoadUnswizzled: 2,
+  maxBankLoadQuadratic: 1
+}
+{
+  basis: [ 13, 23, 36, 1, 2, 4 ],
+  words: 256,
+  maxBankLoadUnswizzled: 1,
+  maxBankLoadQuadratic: 1
+}
+{
+  basis: [ 15, 22, 36, 1, 2, 4 ],
+  words: 256,
+  maxBankLoadUnswizzled: 1,
+  maxBankLoadQuadratic: 1
+}
